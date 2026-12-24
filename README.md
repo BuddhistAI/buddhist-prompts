@@ -50,6 +50,10 @@ Grouped by kind. Some entries are kept here; others stay in the author's own rep
 
 - [my-dharma.md (Shoukei Matsumoto's version)](./personal-ai-setup-english/shoukei-matsumoto-my-dharma/CARD.md): A practitioner's own reading of the Dharma, given to the AI he works with, so both act under it. By Shoukei Matsumoto. English. CC0-1.0
 
+### Skills (no score yet)
+
+- [Pecha print imposition (cut and stack)](./pecha-printing-tibetan/ngawangtrinley-pecha-print-imposition/CARD.md): Reorders a pecha PDF into double-sided A3 sheets with 3 folios each, so you can print, cut the stack into strips and put the piles together in reading order. By Ngawang Trinley (WeBuddhist). Tibetan. MIT
+
 ### Other
 
 - [Two strategies for improving machine translation from Tibetan](./translation-tibetan-to-french/drupchen-two-strategies/CARD.md) ([source](https://buddhistai.github.io/knowledge-base/papers/two-strategies-for-machine-translation-from-tibetan/README.html)): A translator's method note on how to get better French drafts from an AI (context questions first, then French written without the Tibetan in view). Can be pasted into an AI as instructions. By Drupchen. Tibetan → French. CC-BY-4.0
